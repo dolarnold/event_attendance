@@ -1,0 +1,12 @@
+{
+    "name": "flinestones/event_attendance",
+    "require": {
+        "endroid/qr-code": "^6.0"
+    },
+    "authors": [
+        {
+            "name": "dolarnold",
+            "email": "zedekiadol@gmail.com"
+        }
+    ]
+}
